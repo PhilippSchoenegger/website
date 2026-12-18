@@ -301,13 +301,6 @@ a:hover {
   font-style: italic;
 }
 
-.featured-paper-coauthors {
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
-  margin-top: auto;
-  padding-top: var(--space-xs);
-}
-
 /* Mobile: stack featured cards */
 @media (max-width: 800px) {
   .featured-papers-grid {
@@ -730,10 +723,8 @@ a:hover {
   font-style: italic;
 }
 
-.publication-coauthors {
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
-  margin-top: var(--space-xs);
+.contribution {
+  margin-top: var(--space-md);
 }
 
 .publication-abstract {

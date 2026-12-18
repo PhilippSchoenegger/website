@@ -35,5 +35,6 @@ export interface NavItem {
   fellowships?: Fellowship[];
   selected_articles?: Link[];
   publications?: Publication[];
+  contributions?: (Link & { year: number; source: string })[];
   children?: NavItem[];
 }

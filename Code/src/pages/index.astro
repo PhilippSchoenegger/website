@@ -170,7 +170,6 @@ const homepageDescription = "Philipp Schoenegger — Member of Microsoft AI's Fu
                   )}
                 </h3>
                 {pub.journal && <div class="featured-paper-journal">{pub.journal}</div>}
-                {pub.coauthors && <div class="featured-paper-coauthors">with {pub.coauthors}</div>}
               </article>
             ))}
           </div>
@@ -327,6 +326,15 @@ const homepageDescription = "Philipp Schoenegger — Member of Microsoft AI's Fu
             {item.publications && item.publications.length > 0 && (
               <PublicationList publications={item.publications} />
             )}
+            {item.contributions?.map((entry: { year: number; url: string; text: string; source: string }) => (
+              <aside class="publication-card contribution">
+                <div class="publication-year">Contributor · {entry.year}</div>
+                <h4 class="publication-title">
+                  <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.text}</a>
+                </h4>
+                <div class="publication-journal">{entry.source}</div>
+              </aside>
+            ))}
           </div>
           
           <!-- Child navigation -->

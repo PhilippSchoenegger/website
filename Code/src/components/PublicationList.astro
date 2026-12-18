@@ -25,9 +25,6 @@ const sortedPubs = [...publications].sort((a, b) => b.year - a.year);
         )}
       </h4>
       <div class="publication-journal">{pub.journal}</div>
-      {pub.coauthors && (
-        <div class="publication-coauthors">with {pub.coauthors}</div>
-      )}
       <details class="publication-abstract">
         <summary class="abstract-toggle">+ Abstract</summary>
         <div class="abstract-body">{pub.abstract ?? 'Abstract not available.'}</div>
