@@ -175,11 +175,6 @@ sections:
 
               Our health research first analyses more than 500,000 conversations to characterize what people ask, who they ask about, and how queries vary by device and time. A global follow-up analyses 1.7 million health-related conversations across 109 countries and regions, finding that institutional trust predicts usage intensity, while development and health-system characteristics predict the composition of queries.
 
-            contributions:
-              - text: "From Local Gains to Lasting Advantage: What Leaders Must Do Next"
-                url: "https://microsoft.github.io/nfw-reader/posts/local-gains-to-lasting-advantage"
-                source: "The New Future of Work Reader, Microsoft"
-                year: 2026
             publications:
               - year: 2026
                 title: "New Future of Work Report 2026"
