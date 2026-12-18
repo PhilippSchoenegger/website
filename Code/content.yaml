@@ -19,7 +19,7 @@ site:
 
     My current work focuses on the future impacts of advanced artificial intelligence. This includes judgemental forecasting, frontier safety analysis, AI security and privacy research, large-scale data analysis of AI usage, and strategy and policy gaming exercises.
 
-    I have published 43 papers (peer-reviewed articles, preprints, book chapters, etc), which have been cited 2,130 times with an h-index of 17 and an i10-index of 25.
+    My 45 publications include peer-reviewed articles, preprints, book chapters and reports. Google Scholar lists 2,566 citations, an h-index of 19 and an i10-index of 28.
 
     Connect on [Twitter](https://x.com/SchoeneggerPhil), [LinkedIn](https://www.linkedin.com/in/philipp-schoenegger-755117211/), [Google Scholar](https://scholar.google.com/citations?hl=en&user=kDAq8DcAAAAJ&view_op=list_works&sortby=pubdate), or reach out via email at contact.schoenegger&#64;gmail.com.
 
@@ -35,9 +35,9 @@ sections:
     intro: |
       Over my research career in academia and outside of it, I have worked in fields including AI, economics, philosophy, and psychology. This inter- and multi-disciplinary work has led me to use a wide range of methodologies and approaches, ranging from experimental design and survey methods to LLMs and statistical modelling. Across these projects, I have worked on solo-author projects, collaborated in small teams, led a research team of 40+, and contributed to large international consortia. 
       
-      My work has been published specialist journals such as [Journal of Behavioral and Experimental Economics](https://www.sciencedirect.com/science/article/abs/pii/S2214804323000149), [Transactions on Machine Learning Research](https://openreview.net/pdf?id=bbhdeL8EUX), and [Environmental Psychology](https://www.sciencedirect.com/science/article/pii/S0272494424000616), as well as generalist journals like [Science Advances](https://doi.org/10.1126/sciadv.adp1528) and [Nature Communications](https://doi.org/10.1038/s41467-021-27668-9). 
+      My work has been published in specialist journals such as [Journal of Behavioral and Experimental Economics](https://www.sciencedirect.com/science/article/abs/pii/S2214804323000149), [Transactions on Machine Learning Research](https://openreview.net/pdf?id=bbhdeL8EUX), and [Environmental Psychology](https://www.sciencedirect.com/science/article/pii/S0272494424000616), as well as generalist journals like [Science Advances](https://doi.org/10.1126/sciadv.adp1528) and [Nature Communications](https://doi.org/10.1038/s41467-021-27668-9).
       
-      So far, I have published 43 papers (peer-reviewed articles, preprints, book chapters, etc), which have been cited 2,130 times with an h-index of 17 and an i10-index of 25. We have also filed one US patent application. See my [Google Scholar](https://scholar.google.com/citations?hl=en&user=kDAq8DcAAAAJ&view_op=list_works&sortby=pubdate) for a full list of publications.
+      My 45 publications include peer-reviewed articles, preprints, book chapters and reports. Google Scholar lists 2,566 citations, an h-index of 19 and an i10-index of 28. We have also filed one US patent application. See my [Google Scholar](https://scholar.google.com/citations?hl=en&user=kDAq8DcAAAAJ&view_op=list_works&sortby=pubdate) for a full list of publications.
 
       There has also been some media coverage of my work in outlets such as [Forbes](https://www.forbes.com/sites/tomasgorny/2024/12/02/should-businesses-trust-ai-to-predict-customer-behaviors/), [BigThink](https://bigthink.com/thinking/anti-natalism-psychopaths-having-children-immoral/), [Süddeutsche Zeitung](https://www.sueddeutsche.de/politik/ethik-einsicht-und-konsequenz-1.4378347), [The Times](https://www.thetimes.co.uk/article/ethics-professors-don-t-walk-the-walk-d7n6097m8), [Psychology Today](https://www.psychologytoday.com/us/blog/unique-everybody-else/202109/are-dark-triad-traits-adaptive), and [Die Zeit](https://www.zeit.de/2021/49/liberalismus-corona-klima-fdp-friedrich-august-von-hayek/komplettansicht). I have also presented my research at governmental agencies like the [UK Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence), academic institutions like [King's College London](https://www.kcl.ac.uk/) and [INSEAD](https://www.insead.edu/), and business conferences like the [TBD Conference](https://www.thetbdconference.com/).
 
@@ -88,7 +88,7 @@ sections:
               - year: 2026
                 title: "When Large Language Models are More Persuasive Than Incentivized Humans, and Why"
                 journal: "arXiv Preprint arXiv:2505.09662"
-                coauthors: "Francesco Salvi, Jiacheng Liu, Xiaoli Nan, Ramit Debnath, Barbara Fasolo, Evelina Leivada, Gabriel Recchia, Fritz Günther, Ali Zarifhonarvar, Joe Kwon, Zahoor Ul Islam, Marco Dehnert, Daryl Y. H. Lee, Madeline G. Reinecke, David G. Kamper, Mert Kobaş, Adam Sandford, Jonas Kgomo, Luke Hewitt, Shreya Kapoor, Kerem Oktar, Eyup Engin Kucuk, Bo Feng, Cameron R. Jones, Izzy Gainsburg, Sebastian Olschewski, Nora Heinzelmann, Francisco Cruz, Ben M. Tappin, Tao Ma, Peter S. Park, Rayan Onyonka, Arthur Hjorth, Peter Slattery, Qingcheng Zeng, Lennart Finke, Igor Grossmann, Alessandro Salatiello, Ezra Karger"
+                coauthors: "Jiacheng Liu, Francesco Salvi, Xiaoli Nan, Ramit Debnath, Barbara Fasolo, Evelina Leivada, Gabriel Recchia, Fritz Günther, Ali Zarifhonarvar, Joe Kwon, Zahoor Ul Islam, Marco Dehnert, Daryl Y. H. Lee, Madeline G. Reinecke, David G. Kamper, Mert Kobaş, Adam Sandford, Jonas Kgomo, Luke Hewitt, Shreya Kapoor, Kerem Oktar, Eyup Engin Kucuk, Bo Feng, Cameron R. Jones, Izzy Gainsburg, Sebastian Olschewski, Nora Heinzelmann, Francisco Cruz, Ben M. Tappin, Tao Ma, Peter S. Park, Rayan Onyonka, Arthur Hjorth, Peter Slattery, Qingcheng Zeng, Lennart Finke, Igor Grossmann, Alessandro Salatiello, Ezra Karger"
                 url: "https://arxiv.org/abs/2505.09662"
                 abstract: "Large Language Models (LLMs) have been shown to be highly persuasive, but when and why they outperform humans is still an open question. We compare the persuasiveness of two LLMs (Claude 3.5 Sonnet and DeepSeek v3) against humans who had incentives to persuade, using an interactive, real-time conversational setting. We demonstrate that LLMs persuasive superiority is context-dependent: it depends on whether the persuasion attempt is truthful (towards the right answer) or deceptive (towards the wrong answer) and on the LLM model, and wanes over repeated interactions (unlike human persuasiveness). In our first large-scale experiment, humans vs LLMs (Claude 3.5 Sonnet) interacted with other humans who were completing an online quiz for a reward, attempting to persuade them toward a given (either correct or incorrect) answer. Claude was more persuasive than incentivized human persuaders both in truthful and deceptive contexts and it significantly increased accuracy if persuasion was truthful, but decreased it if persuasion was deceptive. In a follow-up experiment with Deepseek v3, we replicated the findings about accuracy but found greater LLM persuasiveness only if the persuasion was deceptive. Linguistic analyses of the persuaders texts suggest that these effects may be due to LLMs expressing higher conviction than humans."
               - year: 2025
@@ -126,8 +126,6 @@ sections:
                 url: "https://arxiv.org/abs/2506.01578"
                 abstract: "Large language model performance can be improved in a large number of ways. Many such techniques, like fine-tuning or advanced tool usage, are time-intensive and expensive. Although prompt engineering is significantly cheaper and often works for simpler tasks, it remains unclear whether prompt engineering suffices for more complex domains like forecasting. Here we show that small prompt modifications rarely boost forecasting accuracy beyond a minimal baseline. In our first study, we tested 38 prompts across Claude 3.5 Sonnet, Claude 3.5 Haiku, GPT-4o, and Llama 3.1 405B. In our second, we introduced compound prompts and prompts from external sources, also including the reasoning models o1 and o1-mini. Our results show that most prompts lead to negligible gains, although references to base rates yield slight benefits. Surprisingly, some strategies showed strong negative effects on accuracy: especially encouraging the model to engage in Bayesian reasoning. These results suggest that, in the context of complex tasks like forecasting, basic prompt refinements alone offer limited gains, implying that more robust or specialized techniques may be required for substantial performance improvements in AI forecasting."
               - year: 2026
-                featured: true
-                featuredOrder: 3
                 title: "Separable Expert Architecture: Toward Privacy-Preserving LLM Personalization via Composable Adapters and Deletable User Proxies"
                 journal: "arXiv Preprint arXiv:2604.21571"
                 coauthors: "Chris Schneider, Ben Bariach"
@@ -137,10 +135,18 @@ sections:
           - id: ai-frontier-safety
             title: Frontier Safety & Security
             intro: |
-              My work on frontier safety and security focuses on emerging risks from advanced AI systems and technical mechanisms for making multiagent and multi-tool AI safer and more reliable.
+              My work on frontier safety and security focuses on emerging risks from advanced AI systems and how institutions respond to them. I also study technical approaches to making multiagent and multi-tool AI safer and more reliable.
 
-              In our work on Seemingly Conscious AI, we identify five hallmarks that lead users to perceive AI systems as conscious and develop a taxonomy of individual and societal risks. In related technical work, we propose both a certification protocol for verifiable agent-to-agent communication and a two-phase security approach that composes per-tool policies before execution and tracks data sensitivity at runtime.
+              In our work on Seemingly Conscious AI, we identify five hallmarks that lead users to perceive AI systems as conscious and develop a taxonomy of individual and societal risks. We then ran a policy game to explore how public and private institutions might respond if an AI system appeared to be conscious. In related technical work, we propose both a certification protocol for verifiable agent-to-agent communication and a two-phase security approach that composes per-tool policies before execution and tracks data sensitivity at runtime.
             publications:
+              - year: 2026
+                featured: true
+                featuredOrder: 3
+                title: "Policy Gaming Institutional Responses to an AI Crisis"
+                journal: "SSRN Working Paper"
+                coauthors: "Deborah Morgan, Lukas Wiedemann, Beatriz Costa-Gomes"
+                url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7674959"
+                abstract: "How might institutions respond to an AI system that appears conscious? In three sessions, 35 Microsoft employees took on the roles of five public and private institutions. We recorded their decisions and surveyed them before and after the exercise. Some participants focused on their own institution’s goals, while others prioritised coordination and safety. Participants broadly supported international cooperation and proactive regulation but expressed little confidence in existing governance arrangements."
               - year: 2026
                 featured: true
                 featuredOrder: 2
@@ -168,7 +174,15 @@ sections:
               My work on AI usage analyses large-scale conversational AI data to understand how people use these systems in practice. Across 37.5 million Copilot conversations, we find that usage varies by device and context: mobile users focus more on health, while desktop use centres on work and technology during business hours.
 
               Our health research first analyses more than 500,000 conversations to characterize what people ask, who they ask about, and how queries vary by device and time. A global follow-up analyses 1.7 million health-related conversations across 109 countries and regions, finding that institutional trust predicts usage intensity, while development and health-system characteristics predict the composition of queries.
+
+              Bea Costa Gomes and I wrote [the section on health and caregiving](https://microsoft.github.io/nfw-reader/reports/2026/society/#finding-357) for the 2026 New Future of Work report. I also contributed to [From Local Gains to Lasting Advantage: What Leaders Must Do Next](https://microsoft.github.io/nfw-reader/posts/local-gains-to-lasting-advantage) in Microsoft’s New Future of Work Reader.
             publications:
+              - year: 2026
+                title: "New Future of Work Report 2026"
+                journal: "Microsoft Research Technical Report MSR-TR-2026-29"
+                coauthors: "Jenna Butler, Alexia Cambon, Alex Farach, Laura Hamill, Brent Hecht, ..."
+                url: "https://www.microsoft.com/en-us/research/publication/new-future-of-work-report-2026/"
+                abstract: "The report examines how AI is changing work for individuals, teams, organisations and society. On page 73, Bea Costa Gomes and I examine how people use chatbots to care for others and navigate health systems. Around one in seven Copilot queries about symptoms or conditions concerned someone other than the user. Across 109 countries and regions, the kinds of help people sought varied with the structure of local health systems."
               - year: 2026
                 featured: true
                 featuredOrder: 1
@@ -234,12 +248,12 @@ sections:
               In our work on improving low-probability judgements, we find that shifting from standard linear elicitation scales and Brier scoring rules to nonlinear (logarithmic) elicitation scales and logarithmic scoring rules can significantly improve accuracy for low-probability judgments. These methodological changes lead to substantial improvements in individual and aggregate accuracy, suggesting promising avenues for enhancing probability judgments of rare events.
 
             publications:
-              - year: 2024
+              - year: 2026
                 title: "Forecasting Long-Run Causal Effects"
-                journal: "Available at SSRN"
-                coauthors: "David R. Bernard"
-                url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4702393"
-                abstract: "Randomized controlled trials (RCT) are the gold standard in causal inference and are often used by decision-makers in public and private sectors. However, RCTs are often expensive and take a long time to complete, making predicting its effects prior to completion practically important. In this paper, we test the forecasting accuracy of groups of experienced forecasters, academic experts, and lay people in predicting such long-run causal effects. To do this, we recruit 511 unique participants and collect 25,980 individual forecasts. Participants predict the short-run as well as long-run effects of seven RCTs that collected data on a treatment effect with a duration of at least 5 years. We find that experienced forecasters and academics outperform lay people. We also find evidence that experienced forecasters perform better than academics on our primary accuracy measure, and that this is, at least in part, due to their superior calibration. While we do find aggregation effects suggesting a wisdom of the crowds effect, we also show that neither experienced forecasters nor academics consistently outperform a set of simple benchmarks. Additionally, we also fail to find evidence that randomly assigned information about good forecasting practices, details about the RCT intervention, or the local study context improves forecasting accuracy. Overall, our finding that experienced forecasters can outperform academic experts is a novel addition to an otherwise mixed literature. However, the general pattern of results is largely in line with other work, showing that forecasting long-run events is extremely difficult and that improving forecasting performance remains somewhat intractable."
+                journal: "Journal of Development Economics"
+                coauthors: "David Rhys Bernard, Mark Himmelstein, Ezra Karger"
+                url: "https://doi.org/10.1016/j.jdeveco.2026.103820"
+                abstract: "Can people predict whether an intervention will still have an effect five years later? We collected 25,980 forecasts from 505 people about seven randomised trials that measured outcomes at least five years after treatment. Experienced forecasters were more accurate than academic experts, who in turn outperformed laypeople. Combining forecasts improved accuracy, but even the two strongest groups struggled to beat simple benchmarks consistently."
               - year: 2024
                 title: "Improving Low-Probability Judgments"
                 journal: "Available at SSRN"
@@ -267,6 +281,11 @@ sections:
 
               
             publications:
+              - year: 2020
+                title: "The Social Turn in Moral Psychology"
+                journal: "Philosophical Psychology (Book Review)"
+                url: "https://doi.org/10.1080/09515089.2020.1719397"
+                abstract: "I review Mark Fedyk’s account of how evidence from the social sciences can inform our understanding of moral thought and action."
               - year: 2023
                 title: "Concrete Over Abstract: Experimental Evidence of Reflective Equilibrium in Population Ethics"
                 journal: "Experiments in Moral and Political Philosophy"
@@ -295,11 +314,17 @@ sections:
           - id: phil-science
             title: Philosophy of Science
             intro: |
-              My philosophy of science research examines examines the relationship between scientific realism and science communication, as well as structural reforms in social science research practices. In our work on scientific realism and science communication, we find that science communicators tend to be more inclined towards scientific antirealism compared to scientists, with both groups showing an overall inclination towards realism. This has important implications for how scientific knowledge is conveyed to the public. 
+              My philosophy of science research examines the relationship between scientific realism and science communication, as well as structural reforms in social science research practices. In our work on scientific realism and science communication, we find that science communicators tend to be more inclined towards scientific antirealism compared to scientists, with both groups showing an overall inclination towards realism. This has important implications for how scientific knowledge is conveyed to the public.
 
               We also argue that discussion sections in standard academic papers can contribute to epistemic malfunctions in social science research by allowing for inappropriate narrativisation of results. We propose eliminating discussion sections from social science research papers and outsourcing them to separate publications, which we argue could lead to several epistemic advantages, including a division of academic labour and better alignment of scientists' personal aims with the aims of science.
 
             publications:
+              - year: 2024
+                title: "On the Ethics of Social Science Research During a Pandemic"
+                journal: "The Social Science of the COVID-19 Pandemic, Oxford University Press, Chapter 42"
+                coauthors: "Theron Pummer"
+                url: "https://academic.oup.com/book/55279"
+                abstract: "In this chapter, we examine the ethical questions social scientists face when conducting research during a pandemic. The chapter forms part of Monica K. Miller’s edited volume on the social science of COVID-19."
               - year: 2023
                 title: "Social Sciences in Crisis: On the Proposed Elimination of the Discussion Section"
                 journal: "Synthese"
@@ -373,6 +398,12 @@ sections:
               With a large international research consortium, I have contributed to several large-scale studies on the social and moral psychology of the COVID-19 pandemic. This work has examined factors influencing public health compliance, national identity, and moral psychology during the pandemic.
               
             publications:
+              - year: 2023
+                title: "On the Trajectory of Discrimination: A Meta-Analysis and Forecasting Survey Capturing 44 Years of Field Experiments on Gender and Hiring Decisions"
+                journal: "Organizational Behavior and Human Decision Processes"
+                coauthors: "Michael Schaerer, Christilene du Plessis, My Hoang Bao Nguyen, Robbie C. M. van Aert, Leo Tiokhin, Daniël Lakens, Elena Giulia Clemente, Thomas Pfeiffer, Anna Dreber, Magnus Johannesson, Cory J. Clark, Gender Audits Forecasting Collaboration, Eric Luis Uhlmann"
+                url: "https://doi.org/10.1016/j.obhdp.2023.104280"
+                abstract: "As a member of the Gender Audits Forecasting Collaboration, I contributed forecasts to a study of hiring discrimination. The team compared predictions from 312 scientists and 499 members of the public with evidence from 85 field audits covering 361,645 job applications. Both groups overestimated how much bias against women persisted and failed to anticipate how little bias against men changed in occupations traditionally associated with women."
               - year: 2023
                 title: "Social and Moral Psychology of COVID-19 Across 69 Countries"
                 journal: "Scientific Data"
