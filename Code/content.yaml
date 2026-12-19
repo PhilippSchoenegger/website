@@ -17,9 +17,9 @@ site:
   intro: |
     **I am a Member of [Microsoft AI](https://microsoft.ai/)'s Futures Team in the Office of the CEO.**
 
-    My current work focuses on the future impacts of advanced artificial intelligence. This includes judgemental forecasting, frontier safety analysis, AI security and privacy research, large-scale data analysis of AI usage, and strategy and policy gaming exercises.
+    My research focuses on the future impacts of advanced artificial intelligence. I work on judgemental forecasting, frontier AI safety, security and privacy, the empirical analysis of AI usage, and strategy and policy gaming.
 
-    My 45 publications include peer-reviewed articles, preprints, book chapters and reports. Google Scholar lists 2,566 citations, an h-index of 19 and an i10-index of 28.
+    Previously, I was a Postdoctoral Researcher at the London School of Economics and Political Science. I received my PhD in Philosophy and Economics from the University of St Andrews.
 
     [Twitter](https://x.com/SchoeneggerPhil) · [LinkedIn](https://www.linkedin.com/in/philipp-schoenegger-755117211/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kDAq8DcAAAAJ&view_op=list_works&sortby=pubdate) · [CV (PDF)](/Philipp-Schoenegger-CV.pdf) · contact.schoenegger&#64;gmail.com
 
@@ -33,13 +33,13 @@ sections:
   - id: research
     title: Research
     intro: |
-      Over my research career in academia and outside of it, I have worked in fields including AI, economics, philosophy, and psychology. This inter- and multi-disciplinary work has led me to use a wide range of methodologies and approaches, ranging from experimental design and survey methods to LLMs and statistical modelling. Across these projects, I have worked on solo-author projects, collaborated in small teams, led a research team of 40+, and contributed to large international consortia. 
+      My research spans AI, economics, philosophy and psychology. I use experiments, surveys and statistical models to study how people and AI systems make judgements and decisions. At LSE, I led a team of over 40 researchers comparing the persuasiveness of large language models and incentivised human participants.
       
-      My work has been published in specialist journals such as Journal of Behavioral and Experimental Economics, Transactions on Machine Learning Research, and Journal of Environmental Psychology, as well as generalist journals like Science Advances and Nature Communications.
+      My work has appeared in Science Advances, Nature Communications, Nature Health, the Journal of Development Economics and Transactions on Machine Learning Research.
       
       My 45 publications include peer-reviewed articles, preprints, book chapters and reports. [Google Scholar](https://scholar.google.com/citations?hl=en&user=kDAq8DcAAAAJ&view_op=list_works&sortby=pubdate) lists 2,566 citations, an h-index of 19 and an i10-index of 28. We have also filed one US patent application.
 
-      There has also been some media coverage of my work in outlets such as [Forbes](https://www.forbes.com/sites/tomasgorny/2024/12/02/should-businesses-trust-ai-to-predict-customer-behaviors/), [BigThink](https://bigthink.com/thinking/anti-natalism-psychopaths-having-children-immoral/), [Süddeutsche Zeitung](https://www.sueddeutsche.de/politik/ethik-einsicht-und-konsequenz-1.4378347), [The Times](https://www.thetimes.co.uk/article/ethics-professors-don-t-walk-the-walk-d7n6097m8), [Psychology Today](https://www.psychologytoday.com/us/blog/unique-everybody-else/202109/are-dark-triad-traits-adaptive), and [Die Zeit](https://www.zeit.de/2021/49/liberalismus-corona-klima-fdp-friedrich-august-von-hayek/komplettansicht). I have also presented my research at governmental agencies like the [UK Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence), academic institutions like [King's College London](https://www.kcl.ac.uk/) and [INSEAD](https://www.insead.edu/), and business conferences like the [TBD Conference](https://www.thetbdconference.com/).
+      My work has been covered by [Forbes](https://www.forbes.com/sites/tomasgorny/2024/12/02/should-businesses-trust-ai-to-predict-customer-behaviors/), [BigThink](https://bigthink.com/thinking/anti-natalism-psychopaths-having-children-immoral/), [Süddeutsche Zeitung](https://www.sueddeutsche.de/politik/ethik-einsicht-und-konsequenz-1.4378347), [The Times](https://www.thetimes.co.uk/article/ethics-professors-don-t-walk-the-walk-d7n6097m8), [Psychology Today](https://www.psychologytoday.com/us/blog/unique-everybody-else/202109/are-dark-triad-traits-adaptive), and [Die Zeit](https://www.zeit.de/2021/49/liberalismus-corona-klima-fdp-friedrich-august-von-hayek/komplettansicht). I have also presented my research at governmental agencies like the [UK Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence), academic institutions like [King's College London](https://www.kcl.ac.uk/) and [INSEAD](https://www.insead.edu/), and business conferences like the [TBD Conference](https://www.thetbdconference.com/).
 
     children:
       # AI Research
@@ -473,7 +473,7 @@ sections:
   - id: positions
     title: Previous Positions
     intro: |
-      My previous positions range from academic roles to professional forecasting. Previously, I have worked as a post-doctoral researcher at the London School of Economics, the Forecasting Research Institute, and completed a PhD in philosophy and economics at the University of St Andrews. I also worked as a professional forecaster at places like Metaculus and Swift, while leading a forecasting team at Seldon Capital. During this time I have taught, presented, and published extensively, with my work receiving coverage in various media outlets, while also engaging in direct forecasting work for corporations, non-governmental organisations, and governments.
+      Before joining Microsoft AI, I was a Postdoctoral Researcher at the London School of Economics and Political Science and a Research Analyst at the Forecasting Research Institute. I also led the forecasting team at Seldon Capital and worked as a professional forecaster with Metaculus and the Swift Centre.
 
 
     children:
@@ -481,7 +481,7 @@ sections:
       - id: academic
         title: Academic
         intro: |
-          My academic positions have included post-doctoral research roles at the London School of Economics's Behavioural Lab, where I worked on applied AI and behavioural science, and at the Forecasting Research Institute, where I worked on AI forecasting and prediction methodology. Before that I had completed a PhD at the University of St Andrews for the dissertation entitled 'Moral Decision-Making: Essays from Philosophy and Economics'.
+          At LSE’s Behavioural Lab, I studied forecasting, persuasion and human–AI interaction. At the Forecasting Research Institute, I worked on AI forecasting and methods for estimating the probability of rare events. My doctoral research at the University of St Andrews focused on moral decision-making.
 
 
         children:
@@ -490,13 +490,13 @@ sections:
             period: "2023-2025"
             intro: |
               
-              From 2023-2025, I was a post-doctoral researcher at the [London School of Economics](https://www.lse.ac.uk/), working at the [Behavioural Lab](https://www.lse.ac.uk/behavioural-lab/?entryId=2319c173-7bdc-45d3-9a69-d12fd54340d7&nodeId=e2e64854-5d30-44fa-a289-a5ef76104f3e). I worked at the intersection of applied AI and behavioural science, publishing in outlets such as ACM Transactions on Interactive Intelligent Systems and Behavior Research Methods.
+              From 2023 to 2025, I was a postdoctoral researcher at the [London School of Economics](https://www.lse.ac.uk/), working at the [Behavioural Lab](https://www.lse.ac.uk/behavioural-lab/?entryId=2319c173-7bdc-45d3-9a69-d12fd54340d7&nodeId=e2e64854-5d30-44fa-a289-a5ef76104f3e). I worked at the intersection of applied AI and behavioural science, publishing in outlets such as ACM Transactions on Interactive Intelligent Systems and Behavior Research Methods.
               
               My position was funded by [Longview Philanthropy](https://www.longview.org/), with research funding support from the [LSE Department of Management](https://www.lse.ac.uk/management), the [Wharton-INSEAD Alliance](https://insead.wharton.upenn.edu/), and the [Wharton AI & Analytics Initiative](https://ai-analytics.wharton.upenn.edu/).
               
-              During this time, I also taught guest lectures at the [LSE](https://www.lse.ac.uk/) and [INSEAD](https://www.insead.edu/), and presented at governmental agencies like the [UK Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence), academic conferences like one at the [King's College London](https://www.kcl.ac.uk/), and business conferences like the [TBD Conference](https://www.thetbdconference.com/), among others.
+              I gave guest lectures at [LSE](https://www.lse.ac.uk/) and [INSEAD](https://www.insead.edu/) and presented my research at the [UK Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence), [King's College London](https://www.kcl.ac.uk/), and the [TBD Conference](https://www.thetbdconference.com/).
 
-              My work received media coverage in [Forbes](https://www.forbes.com/sites/tomasgorny/2024/12/02/should-businesses-trust-ai-to-predict-customer-behaviors/), [BigThink](https://bigthink.com/thinking/anti-natalism-psychopaths-having-children-immoral/), [Astral Codex Ten](https://www.astralcodexten.com/p/mantic-monday-31124), and [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2023/09/do-llms-diminish-diversity-of-thought.html). I also served as a peer reviewer for [Decision](https://www.apa.org/pubs/journals/dec), [Cognition](https://www.sciencedirect.com/journal/cognition), [Personality and Individual Differences](https://www.sciencedirect.com/journal/personality-and-individual-differences), [Royal Society Open](https://royalsocietypublishing.org/rsos), and [PCI RR](https://rr.peercommunityin.org/), among other outlets. 
+              My work received media coverage in [Forbes](https://www.forbes.com/sites/tomasgorny/2024/12/02/should-businesses-trust-ai-to-predict-customer-behaviors/), [BigThink](https://bigthink.com/thinking/anti-natalism-psychopaths-having-children-immoral/), [Astral Codex Ten](https://www.astralcodexten.com/p/mantic-monday-31124), and [Marginal Revolution](https://marginalrevolution.com/marginalrevolution/2023/09/do-llms-diminish-diversity-of-thought.html). I also served as a peer reviewer for [Decision](https://www.apa.org/pubs/journals/dec), [Cognition](https://www.sciencedirect.com/journal/cognition), [Personality and Individual Differences](https://www.sciencedirect.com/journal/personality-and-individual-differences), [Royal Society Open Science](https://royalsocietypublishing.org/rsos), and [PCI RR](https://rr.peercommunityin.org/), among other outlets. 
 
           - id: fri
             title: Forecasting Research Institute
@@ -508,7 +508,7 @@ sections:
             title: University of St Andrews
             period: "2018-2022"
             intro: |
-              From 2018-2022, I completed first a Master's and an then PhD for a thesis entitled 'Moral Decision-Making: Essays from Philosophy and Economics' at St Andrews, where my research moved more heavily into economics and experimental philosophy/psychology as my methods became more quantitatively focused. 
+              At St Andrews, I completed an MLitt in Moral, Political and Legal Philosophy, followed by a PhD in Philosophy and Economics. My research increasingly drew on behavioural economics and experimental philosophy.
             children:
               - id: standrews-phd
                 title: PhD
@@ -524,9 +524,9 @@ sections:
                 children:
                   - id: standrews-mlitt
                     title: MLitt
-                    period: "Completed 2018"
+                    period: "2018–2019"
                     intro: |
-                      In 2018, I completed the MLitt in Moral, Political, and Legal Philosophy at [St Andrews](https://www.st-andrews.ac.uk/), where I was on the 2018-2019 Dean's List.
+                      I completed the MLitt in Moral, Political and Legal Philosophy at [St Andrews](https://www.st-andrews.ac.uk/) and was named to the Dean’s List for 2018–19.
 
               - id: standrews-fellowships
                 title: Fellowships
